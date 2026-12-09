@@ -66,6 +66,10 @@ Dự án Xây dựng hệ thống Nhận diện Biển số xe (License Plate Re
 ## 📋 4. Sơ đồ Pipeline xử lý Bãi xe (Smart Parking Workflow)
 
 ```mermaid
+---
+config:
+  look: classic
+---
 graph TD;
     A[Camera/Video Stream] --> B[YOLO: Phát hiện & Cắt Biển Số];
     B --> C{Có biển số?};
